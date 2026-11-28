@@ -10,15 +10,15 @@ An end-to-end Power BI project for a fictional food-delivery company in Jordan. 
 
 | Home | Summary |
 |---|---|
-| ![Home](Screenshots/home.png) | ![Summary](Screenshots/summary.png) |
+| ![Home](Screenshots/Home.png) | ![Summary](Screenshots/Summary.png) |
 
 | Restaurants & Menu | Operations |
 |---|---|
-| ![Restaurants](Screenshots/restaurants.png) | ![Operations](Screenshots/operations.png) |
+| ![Restaurants](Screenshots/Resturants.png) | ![Operations](Screenshots/Opearations.png) |
 
 | Customers |
 |---|
-| ![Customers](Screenshots/customers.png) |
+| ![Customers](Screenshots/Customers.png) |
 
 ---
 
