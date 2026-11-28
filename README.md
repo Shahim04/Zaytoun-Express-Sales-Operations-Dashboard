@@ -8,18 +8,17 @@ An end-to-end Power BI project for a fictional food-delivery company in Jordan. 
 
 ## 📸 Preview
 
-<!-- Add your screenshots to an /images folder and update the paths below -->
 | Home | Summary |
 |---|---|
-| ![Home](images/home.png) | ![Summary](images/summary.png) |
+| ![Home](Screenshots/home.png) | ![Summary](Screenshots/summary.png) |
 
 | Restaurants & Menu | Operations |
 |---|---|
-| ![Restaurants](images/restaurants.png) | ![Operations](images/operations.png) |
+| ![Restaurants](Screenshots/restaurants.png) | ![Operations](Screenshots/operations.png) |
 
 | Customers |
 |---|
-| ![Customers](images/customers.png) |
+| ![Customers](Screenshots/customers.png) |
 
 ---
 
@@ -35,7 +34,7 @@ An end-to-end Power BI project for a fictional food-delivery company in Jordan. 
 
 ## 🗂️ Dataset
 
-Source file: `PL300_Project_Data_Zaytoun_Express.xlsx` (7 tables)
+Source file: [`Data/PL300_Project_Data_Zaytoun_Express.xlsx`](Data/PL300_Project_Data_Zaytoun_Express.xlsx) (7 tables)
 
 | Table | Description | Grain |
 |---|---|---|
@@ -81,7 +80,7 @@ Star schema with two fact tables and shared dimensions:
 
 ## 📐 DAX
 
-Examples of the measures and columns in the model:
+Examples of the measures and columns in the model. The full list is in [`Dax_Measures/`](Dax_Measures/).
 
 ```DAX
 Total Revenue =
@@ -154,9 +153,10 @@ The data is synthetic, so these are illustrative:
 ## 📁 Repository Structure
 
 ```
-├── PL300_Project_Data_Zaytoun_Express.xlsx   # Source data
-├── Zaytoun_Express_Dashboard.pbix            # Power BI report
-├── images/                                   # Dashboard screenshots
+├── Data/                 # Source Excel file (7 tables)
+├── Dax_Measures/         # All DAX measures, columns and the Date table
+├── Screenshots/          # Dashboard page screenshots
+├── dashboard_cl.pbix     # Power BI report
 └── README.md
 ```
 
@@ -164,8 +164,8 @@ The data is synthetic, so these are illustrative:
 
 ## ▶️ How to Open
 
-1. Download the `.pbix` file and open it in **Power BI Desktop**
-2. If prompted, update the Excel file path in **Transform data → Data source settings**
+1. Download `dashboard_cl.pbix` and open it in **Power BI Desktop**
+2. If prompted, update the Excel file path in **Transform data → Data source settings** (point it to the file in `Data/`)
 3. Click **Refresh**
 
 ---
@@ -175,4 +175,4 @@ The data is synthetic, so these are illustrative:
 **Shahim Al-Rhahleh** – Data Analyst
 Skills: SQL · Python · Power BI · Excel
 
-🔗 [LinkedIn](https://www.linkedin.com/in/your-profile) · 📧 your.email@example.com
+🔗 [LinkedIn](https://www.linkedin.com/in/shahim-rhahleh-7b7350288/) · 💻 [GitHub](https://github.com/Shahim04) · 📧 shhmrhahlh8@gmail.com
